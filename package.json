@@ -5,7 +5,8 @@
   "description": "Automation testing Sibooky (Perpustakaan Digital Kota Semarang) dengan Cypress",
   "scripts": {
     "web": "cypress open",
-    "test": "cypress run --browser chrome"
+    "test": "cypress run --browser chrome",
+    "test:login": "cypress run --browser chrome --spec cypress/e2e/01-login.cy.js"
   },
   "devDependencies": {
     "cypress": "^16.5.1"
