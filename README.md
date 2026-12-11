@@ -8,6 +8,7 @@ Tool: Cypress 16.5.1, Node.js 26, Google Chrome (headless)
 | Spec | Fitur | Test case |
 |---|---|---|
 | `cypress/e2e/01-login.cy.js` | Login | TC-LOG-01 s.d. TC-LOG-03 |
+| `cypress/e2e/02-katalog.cy.js` | Katalog | TC-KAT-01 s.d. TC-KAT-02 |
 
 ## Cara menjalankan
 
@@ -17,7 +18,7 @@ npx cypress install          # kalau binary Cypress belum terunduh
 cp cypress.env.example.json cypress.env.json   # isi email & password akun test
 npm test                      # jalankan semua test (headless, Chrome)
 npm run web                   # mode interaktif (GUI)
-npm run test:login            # per fitur
+npm run test:login            # per fitur (atau test:katalog)
 ```
 
 Kalau `LOGIN_EMAIL` kosong, TC-LOG-03 otomatis di-skip (status *blocked*).

@@ -6,7 +6,8 @@
   "scripts": {
     "web": "cypress open",
     "test": "cypress run --browser chrome",
-    "test:login": "cypress run --browser chrome --spec cypress/e2e/01-login.cy.js"
+    "test:login": "cypress run --browser chrome --spec cypress/e2e/01-login.cy.js",
+    "test:katalog": "cypress run --browser chrome --spec cypress/e2e/02-katalog.cy.js"
   },
   "devDependencies": {
     "cypress": "^16.5.1"
