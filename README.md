@@ -20,6 +20,7 @@ cp cypress.env.example.json cypress.env.json   # isi email & password 2 akun tes
 npm test                      # jalankan semua test (headless, Chrome)
 npm run web                   # mode interaktif (GUI)
 npm run test:login            # per fitur (atau test:katalog / test:favorit)
+npm run list                  # daftar test case (nomor = urutan di Cypress)
 ```
 
 Dua akun dipakai:

@@ -8,7 +8,8 @@
     "test": "cypress run --browser chrome",
     "test:login": "cypress run --browser chrome --spec cypress/e2e/01-login.cy.js",
     "test:katalog": "cypress run --browser chrome --spec cypress/e2e/02-katalog.cy.js",
-    "test:favorit": "cypress run --browser chrome --spec cypress/e2e/03-favorit.cy.js"
+    "test:favorit": "cypress run --browser chrome --spec cypress/e2e/03-favorit.cy.js",
+    "list": "node scripts/list-testcases.js"
   },
   "devDependencies": {
     "cypress": "^16.5.1"
