@@ -1,0 +1,13 @@
+{
+  "name": "qa-sibooky",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automation testing Sibooky (Perpustakaan Digital Kota Semarang) dengan Cypress",
+  "scripts": {
+    "web": "cypress open",
+    "test": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
